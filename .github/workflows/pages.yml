@@ -1,0 +1,52 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Inject OpenWeatherMap key
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          path = Path("src/index.js")
+          text = path.read_text(encoding="utf-8")
+          weather_key = "${{ secrets.OPENWEATHER_API_KEY }}"
+          flickr_key = "${{ secrets.FLICKR_API_KEY }}"
+          unsplash_key = "${{ secrets.UNSPLASH_ACCESS_KEY }}"
+          text = text.replace("__OPENWEATHER_API_KEY__", weather_key)
+          text = text.replace("__FLICKR_API_KEY__", flickr_key)
+          text = text.replace("__UNSPLASH_ACCESS_KEY__", unsplash_key)
+          path.write_text(text, encoding="utf-8")
+          PY
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

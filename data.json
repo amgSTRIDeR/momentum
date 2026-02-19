@@ -1,0 +1,62 @@
+[
+  {
+    "text": "Не волнуйтесь, если что-то не работает. Если бы всё работало, вас бы уволили",
+    "textEn": "Don't worry if it doesn't work right. If everything did, you'd be out of a job",
+    "author": "Mosher’s Law of Software Engineering",
+    "authorEn": "Mosher’s Law of Software Engineering"
+  },
+  {
+    "text": "Для каждой сложной задачи существует решение, которое является быстрым, простым и неправильным",
+    "textEn": "For every complex problem, there's a solution that is simple, neat, and wrong",
+    "author": "Генри Луис Менкен",
+    "authorEn": "H. L. Mencken"
+  },
+  {
+    "text": "Иногда лучше остаться спать дома в понедельник, чем провести всю неделю в отладке написанного в понедельник кода",
+    "textEn": "Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code",
+    "author": "Кристофер Томпсон",
+    "authorEn": "Christopher Thompson"
+  },
+  {
+    "text": "Измерять продуктивность программиста подсчетом строк кода — это так же, как оценивать постройку самолета по его весу",
+    "textEn": "Measuring programming progress by lines of code is like measuring aircraft building progress by weight",
+    "author": "Билл Гейтс",
+    "authorEn": "Bill Gates"
+  },
+  {
+    "text": "Отладка кода вдвое сложнее, чем его написание. Так что если вы пишете код настолько умно, насколько можете, то вы по определению недостаточно сообразительны, чтобы его отлаживать",
+    "textEn": "Everyone knows that debugging is twice as hard as writing a program in the first place. So if you're as clever as you can be when you write it, how will you ever debug it?",
+    "author": "Брайан Керниган",
+    "authorEn": "Brian W. Kernighan"
+  },
+  {
+    "text": "Многие из вас знакомы с достоинствами программиста. Их всего три, и разумеется это: лень, нетерпеливость и гордыня",
+    "textEn": "The three chief virtues of a programmer are: Laziness, Impatience and Hubris",
+    "author": "Ларри Уолл",
+    "authorEn": "Larry Wall"
+  },
+  {
+    "text": "Всегда пишите код так, будто сопровождать его будет склонный к насилию психопат, который знает, где вы живете",
+    "textEn": "Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live",
+    "author": "Мартин Голдинг",
+    "authorEn": "Martin Golding"
+  },
+  {
+    "text": "Программы должны писаться для людей, которые будут их читать, а машины, которые будут эти программы исполнять — второстепенны",
+    "textEn": "Programs must be written for people to read, and only incidentally for machines to execute",
+    "author": "Гарольд (Хэл) Абельсон",
+    "authorEn": "Harold Abelson"
+  },
+  {
+    "text": "Люди, которые думают, что ненавидят компьютеры, на самом деле ненавидят плохих программистов",
+    "textEn": "That's the thing about people who think they hate computers. What they really hate is lousy programmers",
+    "author": "Ларри Нивен",
+    "authorEn": "Larry Niven"
+  },
+  {
+    "text": "Работает? Не трогай",
+    "textEn": "If it works, don't touch it",
+    "author": "Любой программист",
+    "authorEn": "Any programmer"
+  }
+]
